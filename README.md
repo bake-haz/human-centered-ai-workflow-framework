@@ -4,6 +4,27 @@ The Human-Centered AI Workflow Framework (**HCAW**) is an open research artifact
 
 This repository is **not** a prompt collection, an AI productivity toolkit, or an application. Existing AI skills may provide practical material for study, but they enter HCAW only after being transformed into explicit workflow models, implementation specifications, case studies, and evaluation evidence.
 
+## Research Artifact Status
+
+| Field | Current status |
+|---|---|
+| Version | HCAW v0.1.0 |
+| Artifact Type | Documentation and research protocols |
+| Status | Proposed |
+| Maturity | Pre-validation |
+| Empirical Evidence | No completed empirical studies are claimed |
+| Application Status | No executable application or deployment system |
+
+## Start Here
+
+- **Public navigation:** [Research Artifact Index](docs/research-artifact-index.md)
+- **Framework:** [Framework Overview](docs/concepts/framework-overview.md), [HJRF](docs/concepts/human-judgment-retention.md), and [HODP](docs/concepts/oversight-degradation.md)
+- **Core workflow models:** [Knowledge Transformation Workflow](docs/concepts/knowledge-transformation-workflow.md) and [Human Expertise Expression Workflow](docs/concepts/human-expertise-expression-workflow.md)
+- **Implementation examples:** [Implementation example: `video-knowledge`](workflows/knowledge-transformation/video-knowledge-workflow.md) and [Implementation example: `personal-guide-writer`](workflows/human-expertise-expression/personal-guide-writer-workflow.md)
+- **Supporting orchestration:** [Workflow Orchestration Layer](docs/architecture/workflow-orchestration-layer.md) and [Orchestration example: `guide-plus`](workflows/orchestration/guide-plus-orchestration-example.md)
+- **Case and evaluation protocols:** [Supporting case protocol: `youtube-curation`](case-studies/youtube-curation-case-study.md) and [YouTube Curation evaluation protocol](evaluation/case-evaluation/youtube-curation-evaluation-plan.md)
+- **Current release:** [HCAW v0.1.0 — Initial Public Research Artifact](https://github.com/bake-haz/human-centered-ai-workflow-framework/releases/tag/v0.1.0)
+
 ## Research purpose
 
 AI-assisted workflows can improve the speed and scale of knowledge work while quietly changing who frames problems, assesses evidence, resolves uncertainty, and accepts consequences. HCAW makes those allocations explicit and empirically inspectable.
@@ -46,15 +67,15 @@ Core workflow models define general forms of human–AI knowledge work that can 
 1. **[Knowledge Transformation Workflow](docs/concepts/knowledge-transformation-workflow.md)** — governs how identified sources become derived knowledge artifacts while preserving human authority, provenance, uncertainty, and contestability.
 2. **[Human Expertise Expression Workflow](docs/concepts/human-expertise-expression-workflow.md)** — governs how situated human experience, values, and expertise are elicited and expressed through AI-assisted transformation while preserving meaning authority and authorship.
 
-The proposed implementation examples are [Video Knowledge](workflows/knowledge-transformation/video-knowledge-workflow.md), which instantiates the Knowledge Transformation Workflow, and [Personal Guide Writer](workflows/human-expertise-expression/personal-guide-writer-workflow.md), which instantiates the Human Expertise Expression Workflow.
+The proposed implementation examples are [Implementation example: `video-knowledge`](workflows/knowledge-transformation/video-knowledge-workflow.md), which instantiates the Knowledge Transformation Workflow, and [Implementation example: `personal-guide-writer`](workflows/human-expertise-expression/personal-guide-writer-workflow.md), which instantiates the Human Expertise Expression Workflow.
 
 ### Layer 2 — Supporting architecture
 
-The **[Workflow Orchestration Layer](docs/architecture/workflow-orchestration-layer.md)** is proposed supporting architecture for state continuity, artifact relationships, feedback, correction, version history, and repeated human intervention across long-running workflows. It is not an independent parallel workflow model. [Guide Plus](workflows/orchestration/guide-plus-orchestration-example.md) is its proposed implementation example.
+The **[Workflow Orchestration Layer](docs/architecture/workflow-orchestration-layer.md)** is proposed supporting architecture for state continuity, artifact relationships, feedback, correction, version history, and repeated human intervention across long-running workflows. It is not an independent parallel workflow model. [Orchestration example: `guide-plus`](workflows/orchestration/guide-plus-orchestration-example.md) is its proposed implementation example.
 
 ### Layer 3 — Supporting case studies
 
-Case studies examine workflow models and supporting architecture in situated settings without treating domain-specific practice as a new framework concept. The first documented supporting case is the [Source-Grounded Knowledge Curation Case: YouTube Curation](case-studies/youtube-curation-case-study.md). Its [case-specific evaluation protocol](evaluation/case-evaluation/youtube-curation-evaluation-plan.md) defines how evidence could be collected; neither document reports completed empirical findings. `youtube-parenting-research` remains a future supporting case.
+Case studies examine workflow models and supporting architecture in situated settings without treating domain-specific practice as a new framework concept. The first documented [Supporting case protocol: `youtube-curation`](case-studies/youtube-curation-case-study.md) addresses source-grounded knowledge curation. Its [case-specific evaluation protocol](evaluation/case-evaluation/youtube-curation-evaluation-plan.md) defines how evidence could be collected; neither document reports completed empirical findings. `youtube-parenting-research` remains a future supporting case.
 
 ## Human judgment checkpoints
 
@@ -186,7 +207,7 @@ The repository currently contains conceptual foundations, reusable methods and t
 
 ## Contributing and citation
 
-See [CONTRIBUTING.md](CONTRIBUTING.md) for research contribution expectations and [CITATION.cff](CITATION.cff) for citation metadata. Until a release and persistent identifier are available, cite the repository URL and the exact commit or release used.
+See [CONTRIBUTING.md](CONTRIBUTING.md) for research contribution expectations and [CITATION.cff](CITATION.cff) for citation metadata. For the current public version, cite the [HCAW v0.1.0 release](https://github.com/bake-haz/human-centered-ai-workflow-framework/releases/tag/v0.1.0) and identify the exact release or commit used. No persistent DOI has been assigned.
 
 ## License
 
