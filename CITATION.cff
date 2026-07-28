@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this research artifact, cite the repository version you used."
+title: "Human-Centered AI Workflow Framework"
+type: software
+version: "0.1.0"
+date-released: 2026-07-27
+authors:
+  - name: "Zhihui Zhu"
+abstract: "A documentation framework for specifying and evaluating human-centered AI-assisted knowledge workflows."
+keywords:
+  - human-centered AI
+  - human-AI collaboration
+  - human oversight
+  - human judgment
+  - knowledge transformation
+license: "CC-BY-4.0"
