@@ -2,8 +2,9 @@ cff-version: 1.2.0
 message: "If you use this research artifact, cite the repository version you used."
 title: "Human-Centered AI Workflow Framework"
 type: software
-version: "0.1.0"
-date-released: 2026-07-27
+version: "0.1.1"
+date-released: 2026-07-28
+repository-code: "https://github.com/bake-haz/human-centered-ai-workflow-framework"
 authors:
   - name: "Zhihui Zhu"
 abstract: "A documentation framework for specifying and evaluating human-centered AI-assisted knowledge workflows."

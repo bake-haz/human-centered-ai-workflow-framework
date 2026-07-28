@@ -4,6 +4,24 @@ This changelog records the public evolution of the Human-Centered AI Workflow Fr
 
 Version numbers identify repository releases and compatibility changes. They do not indicate empirical validation, theoretical consensus, safety certification, or readiness for high-stakes deployment.
 
+## [v0.1.1] — 2026-07-28
+
+### Release status
+
+- **Purpose:** documentation and metadata consistency maintenance release
+- **Artifact status:** proposed
+- **Research maturity:** pre-validation
+- **Empirical evidence:** no completed studies or empirical findings are claimed
+
+This maintenance release does not change HJRF, HODP, HCAW definitions, workflow models, implementation specifications, case protocols, evaluation protocols, or research scope.
+
+### Changed
+
+- Added the README research-artifact status summary, newcomer navigation, clearer implementation and case labels, and current-release citation guidance.
+- Updated citation metadata to version `0.1.1`, identified the public repository, retained author attribution to Zhihui Zhu, and aligned the release date.
+- Aligned the public repository description and research-oriented topics with the repository's proposed, pre-validation positioning.
+- Replaced the summarized license notice with the canonical CC BY 4.0 legal text to improve automated license recognition without changing licensing intent.
+
 ## [v0.1.0] — 2026-07-27
 
 ### Release status
